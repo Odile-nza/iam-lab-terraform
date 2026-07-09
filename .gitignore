@@ -1,0 +1,18 @@
+# Terraform state - contains sensitive data, never commit
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Terraform provider binaries - too large, downloaded by terraform init
+.terraform/
+
+# Crash logs
+crash.log
+
+# Local variable overrides
+*.tfvars
+*.tfvars.json
+
+# OS files
+.DS_Store
