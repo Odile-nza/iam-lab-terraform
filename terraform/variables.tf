@@ -19,3 +19,4 @@ variable "environment" {
 # trigger
 # fresh creds
 # fix creds
+# plan only pipeline
